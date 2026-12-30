@@ -505,24 +505,5 @@
   "dfb3fc0bac8991ff": "2026-12-30T08:21:00.033917+00:00"
  },
  "pages": {},
- "queue": [
-  {
-   "name": "KAPILA Campaign for Patent Filing",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OU2NPZk9hZWFtbHF5NENpX282MnVZYjh1YTlqdEFEWFdvaHQtVVAxdXB4czBEekxMZmhPY0pDcjhFNlV2YlAteUp1NUpqU3ps?oc=5",
-   "category": "Patent / IPR",
-   "score": 5,
-   "organiser": "Ministry of Education",
-   "mode": "Online",
-   "venue": "",
-   "fee": "Free",
-   "deadline": "",
-   "dates": "",
-   "eligibility": "Higher education institutions",
-   "certificate": "",
-   "summary": "IPR support scheme useful for patent filing and CAS promotion.",
-   "image": "",
-   "brochure": "",
-   "added": "2026-12-30T08:21:00.033917+00:00"
-  }
- ]
+ "queue": []
 }
